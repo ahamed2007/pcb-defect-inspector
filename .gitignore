@@ -1,0 +1,48 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Node
+node_modules/
+dist/
+*.local
+
+# Environment files (keep the .env.example files)
+.env
+backend/.env
+frontend/.env
+
+# Runtime data created by the backend
+backend/inspections.db
+backend/inspections.db-*
+backend/storage/originals/*
+backend/storage/annotated/*
+backend/storage/reports/*
+backend/storage/thumbnails/*
+!backend/storage/**/.gitkeep
+
+# Datasets and training output (large)
+datasets/
+runs/
+
+# Editors / OS
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+
+# Model backups and unused pretrained weights
+models/best_original_backup.pt
+yolo11n.pt
+check_config.py
+check_dataset.py
+check_hardware.py
+check_versions.py
+fix_label_names.py
+test_yolo.py
+verify_filename_fix.py
+.venv-onnx/
+models/best_backup.pt
